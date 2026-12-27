@@ -4,7 +4,7 @@ import "./App.css";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <header className="app-header">
         <h1>Student Routing</h1>
         <p>Dynamic routing and student detail views with React Router</p>
